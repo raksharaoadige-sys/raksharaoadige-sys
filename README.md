@@ -1,176 +1,131 @@
-<!-- Header -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0d1117&height=1&section=header" />
-</div>
-
-```
-╔══════════════════════════════════════════════════════════════════╗
-║                                                                  ║
-║   ███╗   ███╗ █████╗ ███╗   ██╗██╗   ██╗██╗████████╗██╗  ██╗     ║
-║   ████╗ ████║██╔══██╗████╗  ██║██║   ██║██║╚══██╔══╝██║  ██║     ║
-║   ██╔████╔██║███████║██╔██╗ ██║██║   ██║██║   ██║   ███████║     ║
-║   ██║╚██╔╝██║██╔══██║██║╚██╗██║╚██╗ ██╔╝██║   ██║   ██╔══██║     ║
-║   ██║ ╚═╝ ██║██║  ██║██║ ╚████║ ╚████╔╝ ██║   ██║   ██║  ██║     ║
-║   ╚═╝     ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝  ╚═══╝  ╚═╝   ╚═╝   ╚═╝  ╚═╝     ║
-║                                                                  ║
-║              student. builder. anime enjoyer.                    ║
-║                                                                  ║
-╚══════════════════════════════════════════════════════════════════╝
-```
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%24+whoami+%E2%86%92+manvith%2C+full+stack+dev+%40+india;%24+cat+stack.txt+%E2%86%92+react+%7C+next+%7C+ts+%7C+supabase;%24+ls+projects%2F+%E2%86%92+animerealm.in+%F0%9F%8E%8C;%24+git+status+%E2%86%92+always+building%2C+never+done;%24+echo+%22open+to+collabs%22+%E2%86%92+true" />
-</div>
-
-<br/>
-
----
-
-## ❯ About me
-
-```typescript
-  Name       : "Manvith",
-  Role       : ["Student", "Full Stack Developer"],
-  Location   : "India 🇮🇳",
-  Currently  : "Building animerealm.in 🎌",
-  Stack      : [
-    "React", "Next.js", "TypeScript",
-    "Node.js", "Supabase", "Vercel"
-  ],
-  Interests  : ["Anime", "Open Source", "Shipping stuff"],
-  OpenToWork : true, always// slide into issues/PRs anytime 👀
-};
-
-export default manvith;
-```
-
----
-
-## ❯ ls -la projects/
-
-```
-drwxr-xr-x  manvith  staff   animerealm/
-  ├── 🟢  status      →  live @ animerealm.in
-  ├── 📦  stack       →  Next.js · TypeScript · Supabase · Vercel
-  ├── ✨  features    →  clean UI · ad-free · fast streaming
-  └── 🔧  state       →  actively building & shipping
-```
-
 <div align="center">
 
-[![portfolio](https://img.shields.io/badge/raksha-s-portfolio.vercel.app-live-00FF41?style=for-the-badge&logo=vercel&logoColor=black&labelColor=0d1117)](https://raksha-s-portfolio.vercel.app)
+# 👨‍💻 Raksha Rao Adige
+
+### Building scalable systems • Exploring AI • Writing clean code
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;Systems+Engineer;Open+Source+Enthusiast;Always+Learning+Something+New" />
 
 </div>
 
 ---
 
-## ❯ cat stack.json
+## 🚀 About Me
+
+```yaml
+name: Raksha Rao Adige
+github: raksharaoadige-sys
+role: Software Developer
+focus:
+  - Backend Development
+  - System Design
+  - Cloud Technologies
+  - AI & Automation
+currently_learning:
+  - Distributed Systems
+  - Kubernetes
+  - LLM Applications
+```
+
+---
+
+## 🛠️ Tech Stack
+
+### Languages
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![Java](https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00)
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=next.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/TailwindCSS-0D1117?style=for-the-badge&logo=tailwind-css&logoColor=06B6D4)
+
+### Backend & Database
+
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=node.js&logoColor=339933)
+![Express](https://img.shields.io/badge/Express-0D1117?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=4169E1)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
+
+### DevOps & Cloud
+
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=326CE5)
+![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<table>
-<tr>
-<td valign="top" width="33%">
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=raksharaoadige-sys&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
-**// frontend**
-```
-  JavaScript
-  TypeScript
-  React
-  Next.js
-  HTML · CSS
-  Tailwind
-```
-
-</td>
-<td valign="top" width="33%">
-
-**// backend & db**
-```
-  Node.js
-  Supabase
-  REST APIs
-  PostgreSQL
-```
-
-</td>
-<td valign="top" width="33%">
-
-**// tooling**
-```
-  Git · GitHub
-  Vite
-  Vercel
-  VS Code
-```
-
-</td>
-</tr>
-</table>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raksharaoadige-sys&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" />
 
 </div>
 
 ---
 
-## ❯ git log --stat
+## 🔥 Contribution Streak
 
 <div align="center">
 
-<img height="160" src="https://streak-stats.demolab.com?user=raksharaoadige-sys&theme=dark&hide_border=true&background=0d1117&ring=00FF41&fire=00c896&currStreakLabel=00FF41&sideLabels=888888&dates=555555&stroke=00FF4130" />
-
-<img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=raksharaoadige-sys&theme=github_dark" />
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=raksharaoadige-sys&theme=github_dark" />
+<img src="https://streak-stats.demolab.com?user=raksharaoadige-sys&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
 
 ---
 
-## ❯ cat activity.log
+## 🌌 Activity Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raksharaoadige-sys&bg_color=0d1117&color=00FF41&line=00c896&point=ffffff&area=true&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raksharaoadige-sys&theme=tokyo-night&hide_border=true&bg_color=0D1117" />
 
 </div>
 
 ---
 
-## ❯ ./connect.sh
+## 🎯 Current Goals
 
-<div align="center">
+- 🚀 Build scalable backend systems
+- 🤖 Explore AI-powered applications
+- ☁️ Master cloud-native development
+- 📚 Contribute more to open source
+- ⚡ Continuously improve engineering skills
 
-```sh
-$ curl -X GET "https://manvith.dev/contact"
-```
+---
 
-[![Gmail](https://img.shields.io/badge/gmail-raksharaoadige@tlc.edu.in-EA4335?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117)](mailto:raksharaoadige@tlc.edu.in)
-&nbsp;
-[![Website](https://img.shields.io/badge/web-raksha-s-portfolio.vercel.app-00FF41?style=flat-square&logo=firefoxbrowser&logoColor=white&labelColor=0d1117)](https://raksha-s-portfolio.vercel.app)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/github-raksharaoadige-sys-ffffff?style=flat-square&logo=github&logoColor=white&labelColor=0d1117)](https://github.com/raksharaoadige-sys)
+## 🤝 Connect
 
-<br/>
+<p align="center">
 
-![visitors](https://komarev.com/ghpvc/?username=raksharaoadige-sys&style=flat-square&color=00FF41&label=profile+visits&labelColor=0d1117)
+<a href="https://github.com/raksharaoadige-sys">
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-</div>
+<a href="https://www.linkedin.com">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2"/>
+</a>
+
+<a href="mailto:your-email@example.com">
+<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
+</a>
+
+</p>
 
 ---
 
 <div align="center">
 
-```
-╔═══════════════════════════════════════════════╗
-║       "crativity is my best quality"                                      ║
-║                                  — raksha     ║
-╚═══════════════════════════════════════════════╝
-```
+### ⚡ "Code. Build. Learn. Repeat."
 
-*ship. break. fix. repeat.*
+![](https://komarev.com/ghpvc/?username=raksharaoadige-sys&style=for-the-badge&color=58A6FF)
 
 </div>
